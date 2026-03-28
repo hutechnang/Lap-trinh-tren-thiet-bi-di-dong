@@ -1,0 +1,12 @@
+[2025-11-24 10:12:48] Domain: microsoft.com | Loi: Loi ket noi hoac timeout: microsoft.com
+Chi tiet: IOException - Khong the ket noi den: microsoft.com
+Stack trace: com.mycompany.bai04_2280602045_dinhngocnang.BAI04_BT01.getInetAddressWithTimeout(BAI04_BT01.java:128)
+---
+[2025-11-24 10:23:13] Domain: microsoft.com | Loi: Loi ket noi hoac timeout: microsoft.com
+Chi tiet: IOException - Khong the ket noi den: microsoft.com
+Stack trace: com.mycompany.bai04_2280602045_dinhngocnang.BAI04_BT01.getInetAddressWithTimeout(BAI04_BT01.java:121)
+---
+[2025-11-24 10:26:28] Domain: microsoft.com | Loi: Loi ket noi hoac timeout: microsoft.com
+Chi tiet: IOException - Khong the ket noi den: microsoft.com
+Stack trace: com.mycompany.bai04_2280602045_dinhngocnang.BAI04_BT01.getInetAddressWithTimeout(BAI04_BT01.java:121)
+---
